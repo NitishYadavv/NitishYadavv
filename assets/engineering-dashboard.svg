@@ -96,7 +96,7 @@
 
   <!-- FoodieExpress card -->
   <rect x="790" y="578" width="345" height="238" rx="13" fill="#111713" stroke="#69746c" stroke-width="1.5"/>
-  <text x="814" y="620" class="mono white" font-size="25">FoodieExpress</text>
+  <text x="814" y="620" class="mono white" font-size="20">FoodieExpress</text>
   <rect x="976" y="594" width="137" height="31" rx="6" fill="#102819" stroke="#76ed8d"/>
   <text x="1044" y="615" text-anchor="middle" class="mono green" font-size="14">FULL-STACK</text>
   <text x="814" y="662" class="mono" fill="#d2dbd4" font-size="17">Online food ordering &amp;</text>
@@ -110,7 +110,7 @@
 
   <!-- Smart Doorbell card -->
   <rect x="1154" y="578" width="354" height="238" rx="13" fill="#111713" stroke="#69746c" stroke-width="1.5"/>
-  <text x="1178" y="620" class="mono white" font-size="24">Smart Doorbell</text>
+  <text x="1178" y="620" class="mono white" font-size="20">Smart Doorbell</text>
   <rect x="1350" y="594" width="135" height="31" rx="6" fill="#102819" stroke="#76ed8d"/>
   <text x="1417" y="615" text-anchor="middle" class="mono green" font-size="14">IoT SYSTEM</text>
   <text x="1178" y="662" class="mono" fill="#d2dbd4" font-size="17">Visitor alerts, image capture</text>
