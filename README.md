@@ -19,37 +19,43 @@
 
 <div align="center">
 
-**LANGUAGES**
+### `CORE TECHNOLOGIES`
+
+**Programming Languages**
 
 ![Languages](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts)
 
-<br/>
-
-**FRONTEND DEVELOPMENT**
+**Frontend Engineering**
 
 ![Frontend](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite)
 
-<br/>
-
-**BACKEND & DATABASES**
+**Backend & Databases**
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,django,flask,mongodb,mysql,postgres)
 
-<br/>
+**Cloud, DevOps & Infrastructure**
 
-**CLOUD & DEVOPS**
+![Cloud and DevOps](https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions)
 
-![DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,githubactions,linux,nginx)
+**AI / ML & Data Science**
 
-<br/>
+![AI and ML](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn)
 
-**AI / ML & DEVELOPMENT TOOLS**
+**Developer Tools**
 
-![AI and Tools](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,git,github,vscode,postman)
+![Developer Tools](https://skillicons.dev/icons?i=git,github,vscode,postman)
+
+---
+
+### `CURRENTLY EXPLORING`
+
+![Learning Technologies](https://skillicons.dev/icons?i=kubernetes,jenkins,spring)
+
+`MLOps` · `Advanced Kubernetes` · `CI/CD Automation` · `Spring Boot`
 
 </div>
 
----
+> Constantly expanding my engineering toolkit through hands-on projects, experimentation and continuous learning.
 
 ## `03 / SELECTED ENGINEERING PROJECTS`
 
