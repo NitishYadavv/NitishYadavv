@@ -96,6 +96,7 @@ Ongoing research exploring machine learning approaches for early sepsis risk pre
 
 `Python` `Pandas` `NumPy` `Scikit-learn` `MIMIC-IV`
 
+
 ### 04. Personal Portfolio
 
 A personal engineering portfolio showcasing projects, technical capabilities and professional identity.
@@ -106,7 +107,24 @@ A personal engineering portfolio showcasing projects, technical capabilities and
 
 ---
 
-## `04 / ENGINEERING INTERESTS`
+---
+
+## `04 / DEVELOPER ANALYTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=NitishYadavv&show_icons=true&hide_border=true&bg_color=0D1117&title_color=73D99B&icon_color=73D99B&text_color=E6EDF3&rank_icon=github" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=NitishYadavv&theme=dark&hide_border=true&background=0D1117&ring=73D99B&fire=E8A34A&currStreakLabel=73D99B" />
+
+<br/><br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitishYadavv&layout=compact&hide_border=true&bg_color=0D1117&title_color=73D99B&text_color=E6EDF3&langs_count=8" />
+
+</div>
+
+
+## `05 / ENGINEERING INTERESTS`
 
 - Full-Stack & Product Engineering
 - Artificial Intelligence & Machine Learning
@@ -117,7 +135,7 @@ A personal engineering portfolio showcasing projects, technical capabilities and
 
 ---
 
-## `05 / CURRENTLY EXPLORING`
+## `06 / CURRENTLY EXPLORING`
 
 - Building more production-oriented full-stack applications.
 - Advancing machine learning and model explainability workflows.
@@ -126,7 +144,7 @@ A personal engineering portfolio showcasing projects, technical capabilities and
 
 ---
 
-## `06 / LET'S CONNECT`
+## `07 / LET'S CONNECT`
 
 I'm interested in collaborating on meaningful software projects, exploring engineering challenges and connecting with people who love building technology.
 
