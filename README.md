@@ -1,72 +1,53 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ================================================= -->
+<!-- NITISH YADAV | ENGINEERING PROFILE -->
+<!-- ================================================= -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07130D,50:123D28,100:1C6B43&height=190&section=header&text=NITISH%20YADAV&fontSize=48&fontColor=E8F5E9&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20%7C%20AI%2FML%20%7C%20CLOUD&descSize=13&descAlignY=59&animation=fadeIn" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=73D99B&center=true&vCenter=true&width=650&lines=Building+ideas+into+intelligent+systems.;Engineering+solutions+from+problem+to+production.;Full-Stack+Development+%7C+AI%2FML+%7C+DevOps." alt="Typing introduction" />
+<img src="./assets/engineering-dashboard.svg" width="100%" alt="Nitish Yadav — Engineering Workspace"/>
 
 <br/>
 
-<a href="https://nitish-portfolio-xi-nine.vercel.app/">
-  <img src="https://img.shields.io/badge/PORTFOLIO-163D29?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/nitish-yadavvv/">
-  <img src="https://img.shields.io/badge/LINKEDIN-163D29?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:mrnitishyadavv@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-163D29?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+**SOFTWARE ENGINEERING · PRODUCT DEVELOPMENT · INTELLIGENT SYSTEMS**
 
 </div>
-
----
-
-## `01 / ABOUT ME`
-
-I'm a Computer Science and Engineering student at **Pandit Deendayal Energy University (PDEU)**, focused on building practical software products and intelligent systems.
-
-I enjoy working across the complete engineering lifecycle — from designing interfaces and developing backend systems to integrating machine learning workflows and automating deployments.
-
-My approach to engineering:
-
-<div align="center">
-
-### PROBLEM → LOGIC → CODE → IMPACT
-
-</div>
-
-- Building full-stack applications and RESTful APIs.
-- Exploring Machine Learning and Explainable AI.
-- Working with containerization, cloud infrastructure and CI/CD.
-- Turning complex technical ideas into practical solutions.
-
-Currently pursuing my B.Tech in Computer Science and Engineering, graduating in **2027**.
 
 ---
 
 ## `02 / TECHNOLOGY STACK`
 
-**Languages**
+<div align="center">
+
+**LANGUAGES**
 
 ![Languages](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts)
 
-**Frontend Development**
+<br/>
+
+**FRONTEND DEVELOPMENT**
 
 ![Frontend](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite)
 
-**Backend & Databases**
+<br/>
+
+**BACKEND & DATABASES**
 
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,django,flask,mongodb,mysql,postgres)
 
-**Cloud & DevOps**
+<br/>
+
+**CLOUD & DEVOPS**
 
 ![DevOps](https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,githubactions,linux,nginx)
 
-**AI / ML & Development Tools**
+<br/>
 
-![AI and Tools](https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,git,github,vscode,postman)
+**AI / ML & DEVELOPMENT TOOLS**
+
+![AI and Tools](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,git,github,vscode,postman)
+
+</div>
 
 ---
 
@@ -96,7 +77,6 @@ Ongoing research exploring machine learning approaches for early sepsis risk pre
 
 `Python` `Pandas` `NumPy` `Scikit-learn` `MIMIC-IV`
 
-
 ### 04. Personal Portfolio
 
 A personal engineering portfolio showcasing projects, technical capabilities and professional identity.
@@ -104,8 +84,6 @@ A personal engineering portfolio showcasing projects, technical capabilities and
 **Engineering focus:** Responsive frontend engineering, visual design, animation and deployment.
 
 `Next.js` `React` `TypeScript` `CSS` `Vercel`
-
----
 
 ---
 
@@ -123,6 +101,7 @@ A personal engineering portfolio showcasing projects, technical capabilities and
 
 </div>
 
+---
 
 ## `05 / ENGINEERING INTERESTS`
 
@@ -151,22 +130,24 @@ I'm interested in collaborating on meaningful software projects, exploring engin
 <div align="center">
 
 <a href="https://github.com/NitishYadavv">
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/nitish-yadavvv/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://nitish-portfolio-xi-nine.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-176B43?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Portfolio-176B43?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 <a href="mailto:mrnitishyadavv@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
 
 **"Code with purpose, automate with precision, and never stop learning."**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1C6B43,50:123D28,100:07130D&height=110&section=footer"/>
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1C6B43,50:123D28,100:07130D&height=110&section=footer" />
 
 </div>
