@@ -17,39 +17,39 @@
 
 ## `02 / TECHNOLOGY STACK`
 
-<div align="center">
+<div align="left">
 
 ### `CORE TECHNOLOGIES`
 
 **Programming Languages**
 
-![Languages](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts)
+![Languages](https://skillicons.dev/icons?i=c,cpp,java,python,js,ts&perline=10&size=48)
 
 **Frontend Engineering**
 
-![Frontend](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite)
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&perline=10&size=48)
 
 **Backend & Databases**
 
-![Backend](https://skillicons.dev/icons?i=nodejs,express,django,flask,mongodb,mysql,postgres)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,django,flask,mongodb,mysql,postgres&perline=10&size=48)
 
 **Cloud, DevOps & Infrastructure**
 
-![Cloud and DevOps](https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions)
+![Cloud and DevOps](https://skillicons.dev/icons?i=aws,docker,linux,nginx,githubactions&perline=10&size=48)
 
 **AI / ML & Data Science**
 
-![AI and ML](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn)
+![AI and ML](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&perline=10&size=48)
 
 **Developer Tools**
 
-![Developer Tools](https://skillicons.dev/icons?i=git,github,vscode,postman)
+![Developer Tools](https://skillicons.dev/icons?i=git,github,vscode,postman&perline=10&size=48)
 
 ---
 
 ### `CURRENTLY EXPLORING`
 
-![Learning Technologies](https://skillicons.dev/icons?i=kubernetes,jenkins,spring)
+![Learning Technologies](https://skillicons.dev/icons?i=kubernetes,jenkins,spring&perline=10&size=48)
 
 `MLOps` · `Advanced Kubernetes` · `CI/CD Automation` · `Spring Boot`
 
