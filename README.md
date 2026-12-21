@@ -59,21 +59,45 @@
 
 ## `03 / SELECTED ENGINEERING PROJECTS`
 
-### 01. FoodieExpress — Online Food Ordering System
 
-A full-stack food ordering and management application featuring customer ordering, cart management and an administrator dashboard.
+### 01. FoodieExpress — Full-Stack Food Ordering Platform
 
-**Engineering focus:** Frontend–backend integration, REST APIs, MongoDB persistence, Docker containerization and Nginx.
 
-`React` `Node.js` `Express` `MongoDB` `Docker` `Nginx`
+<img align="left" width="220" src="https://github.com/NitishYadavv/FoodieExpress/blob/main/docs/screenshots/02-food-menu.png?raw=true" alt="FoodieExpress Preview"/>
 
-### 02. IoT Smart Doorbell & Remote Door Lock
+**Full-Stack Development**
 
-An ESP32-CAM-based smart doorbell that enables visitor notifications, remote image capture and door locking through Telegram.
+A full-stack food ordering platform featuring food discovery, customer ordering, cart management and an administrative dashboard.
 
-**Engineering focus:** Embedded programming, hardware integration, IoT communication and relay-based automation.
+**Tech Stack:** React · Node.js · Express · MongoDB · Docker
 
-`ESP32-CAM` `Embedded C/C++` `Telegram Bot API` `Wi-Fi` `IoT`
+[View GitHub Repository ↗](https://github.com/NitishYadavv/FoodieExpress)
+
+<br clear="left"/>
+
+
+### 02. IOT Smart Doorbell & Remote Door Lock
+
+
+<img align="left" width="220" src="https://github.com/NitishYadavv/smart-doorbell-esp32-cam/blob/main/docs/images/project-overview.jpg?raw=true" alt="Smart Doorbell Preview"/>
+
+**IoT & Embedded Systems**
+
+An ESP32-CAM-based smart doorbell featuring Telegram visitor notifications, remote image capture, and wireless door lock/unlock control.
+
+**Tech Stack:** ESP32-CAM · Embedded C/C++ · Arduino IDE · Telegram Bot API · Wi-Fi · Relay Automation
+
+<br clear="left"/>
+
+[View GitHub Repository ↗](https://github.com/NitishYadavv/smart-doorbell-esp32-cam)
+
+<br clear="left"/>
+
+
+
+
+
+
 
 ### 03. Early Sepsis Prediction Using ML & Explainable AI
 
