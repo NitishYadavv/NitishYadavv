@@ -114,13 +114,22 @@ An ongoing research project exploring early sepsis risk prediction using MIMIC-I
 
 ### 04. Personal Portfolio
 
-A personal engineering portfolio showcasing projects, technical capabilities and professional identity.
 
-**Engineering focus:** Responsive frontend engineering, visual design, animation and deployment.
+<img align="left" width="220" src="https://github.com/NitishYadavv/NitishYadavv/blob/main/assets/portfolio-preview.webp?raw=true" alt="Personal Portfolio Preview"/>
 
-`Next.js` `React` `TypeScript` `CSS` `Vercel`
+**Product & AI Engineering Portfolio**
 
----
+A personal engineering portfolio showcasing projects, technical capabilities, professional experience and certifications.
+
+**Tech Stack:** Next.js · React · TypeScript · CSS · Vercel
+
+<br clear="left"/>
+
+[Visit Live Portfolio ↗](https://nitish-portfolio-xi-nine.vercel.app/)
+
+<br clear="left"/>
+
+
 
 ## `04 / DEVELOPER ANALYTICS`
 
