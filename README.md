@@ -94,21 +94,23 @@ An ESP32-CAM-based smart doorbell featuring Telegram visitor notifications, remo
 <br clear="left"/>
 
 
-
-
-
-
-
-
 ### 03. Early Sepsis Prediction Using ML & Explainable AI
+
+
+<img align="left" width="220" src="https://github.com/NitishYadavv/Early-Sepsis-Prediction/blob/main/assets/sepsis-preview.webp?raw=true" alt="Smart Doorbell Preview"/>
 
 **Ongoing Research**
 
 An ongoing research project exploring early sepsis risk prediction using MIMIC-IV clinical data, machine learning and Explainable AI.
 
-**Tech Stack:** Python · MIMIC-IV · Pandas · NumPy · Scikit-learn · SHAP
+**Tech Stack:** Python · Pandas · NumPy · Scikit-learn · XGBoost · SHAP
+
+<br clear="left"/>
 
 [View GitHub Repository ↗](https://github.com/NitishYadavv/Early-Sepsis-Prediction)
+
+<br clear="left"/>
+
 
 ### 04. Personal Portfolio
 
