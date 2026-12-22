@@ -99,13 +99,16 @@ An ESP32-CAM-based smart doorbell featuring Telegram visitor notifications, remo
 
 
 
+
 ### 03. Early Sepsis Prediction Using ML & Explainable AI
 
-Ongoing research exploring machine learning approaches for early sepsis risk prediction using historical ICU patient data.
+**Ongoing Research**
 
-**Engineering focus:** Clinical data preprocessing, feature engineering, predictive modelling and explainable AI exploration.
+An ongoing research project exploring early sepsis risk prediction using MIMIC-IV clinical data, machine learning and Explainable AI.
 
-`Python` `Pandas` `NumPy` `Scikit-learn` `MIMIC-IV`
+**Tech Stack:** Python · MIMIC-IV · Pandas · NumPy · Scikit-learn · SHAP
+
+[View GitHub Repository ↗](https://github.com/NitishYadavv/Early-Sepsis-Prediction)
 
 ### 04. Personal Portfolio
 
