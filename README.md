@@ -131,21 +131,20 @@ A personal engineering portfolio showcasing projects, technical capabilities, pr
 
 
 
-## `04 / DEVELOPER ANALYTICS`
 
-<div align="center">
+## 04 / DEVELOPER ANALYTICS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=NitishYadavv&show_icons=true&hide_border=true&bg_color=0D1117&title_color=73D99B&icon_color=73D99B&text_color=E6EDF3&rank_icon=github" />
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=NitishYadavv&show_icons=true&hide_border=true&bg_color=0D1117&title_color=70D9A0&icon_color=70D9A0&text_color=C9D1D9" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=NitishYadavv&hide_border=true&background=0D1117&ring=70D9A0&fire=70D9A0&currStreakLabel=70D9A0&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+</p>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=NitishYadavv&theme=dark&hide_border=true&background=0D1117&ring=73D99B&fire=E8A34A&currStreakLabel=73D99B" />
+### Most Used Languages
 
-<br/><br/>
+<p align="center">
+  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitishYadavv&layout=compact&hide_border=true&bg_color=0D1117&title_color=70D9A0&text_color=C9D1D9&langs_count=8" />
+</p>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitishYadavv&layout=compact&hide_border=true&bg_color=0D1117&title_color=73D99B&text_color=E6EDF3&langs_count=8" />
-
-</div>
-
----
 
 ## `05 / ENGINEERING INTERESTS`
 
