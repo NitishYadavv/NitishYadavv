@@ -150,16 +150,41 @@ A personal engineering portfolio showcasing projects, technical capabilities, pr
 </p>
 
 
-## `05 / ENGINEERING INTERESTS`
 
-- Full-Stack & Product Engineering
-- Artificial Intelligence & Machine Learning
-- Cloud-Native Applications
-- DevOps & Deployment Automation
-- System Design & Backend Engineering
-- MLOps and Intelligent Automation
+## 05 / ENGINEERING INTERESTS
 
----
+<p align="center">
+  <i>Exploring the intersection of software engineering, intelligent systems and scalable infrastructure.</i>
+</p>
+
+### 01 — Full-Stack & Product Engineering
+
+Building end-to-end digital products, from intuitive user interfaces and robust backend architectures to database design and deployment.
+
+`React` · `Next.js` · `Node.js` · `Express` · `MongoDB`
+
+### 02 — AI/ML & Explainable AI
+
+Exploring predictive modelling, intelligent systems, machine learning workflows and interpretable AI through applied research.
+
+`Python` · `PyTorch` · `Scikit-learn` · `XGBoost` · `SHAP`
+
+### 03 — Cloud-Native Development
+
+Designing cloud-powered applications, serverless workflows and containerized services with an emphasis on scalability and reliability.
+
+`AWS` · `Docker` · `Lambda` · `S3` · `DynamoDB`
+
+### 04 — DevOps & System Design
+
+Exploring automation, CI/CD pipelines, infrastructure orchestration and system architecture for dependable software delivery.
+
+`Git` · `GitHub` · `Jenkins` · `Kubernetes` · `CI/CD`
+
+<p align="center">
+  <b>THINK · BUILD · AUTOMATE · IMPROVE</b>
+</p>
+
 
 ## `06 / CURRENTLY EXPLORING`
 
