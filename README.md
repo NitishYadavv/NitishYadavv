@@ -151,35 +151,71 @@ A personal engineering portfolio showcasing projects, technical capabilities, pr
 
 
 
-## 05 / ENGINEERING INTERESTS
+
+<h2>05 / ENGINEERING INTERESTS</h2>
 
 <p align="center">
   <i>Exploring the intersection of software engineering, intelligent systems and scalable infrastructure.</i>
 </p>
 
-### 01 — Full-Stack & Product Engineering
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Building end-to-end digital products, from intuitive user interfaces and robust backend architectures to database design and deployment.
+<h3>🟢 01 / Full-Stack & Product Engineering</h3>
 
-`React` · `Next.js` · `Node.js` · `Express` · `MongoDB`
+Building end-to-end digital products, combining intuitive interfaces, robust backend systems and scalable application architecture.
 
-### 02 — AI/ML & Explainable AI
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Node.js-234B32?style=flat-square&logo=node.js&logoColor=68A063"/>
+<img src="https://img.shields.io/badge/Express-303030?style=flat-square&logo=express&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/MongoDB-123D2B?style=flat-square&logo=mongodb&logoColor=47A248"/>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🟣 02 / AI/ML & Explainable AI</h3>
 
 Exploring predictive modelling, intelligent systems, machine learning workflows and interpretable AI through applied research.
 
-`Python` · `PyTorch` · `Scikit-learn` · `XGBoost` · `SHAP`
+<img src="https://img.shields.io/badge/Python-193B59?style=flat-square&logo=python&logoColor=FFD43B"/>
+<img src="https://img.shields.io/badge/PyTorch-49251D?style=flat-square&logo=pytorch&logoColor=EE4C2C"/>
+<img src="https://img.shields.io/badge/Scikit--learn-49351C?style=flat-square&logo=scikitlearn&logoColor=F7931E"/>
+<img src="https://img.shields.io/badge/XGBoost-183D32?style=flat-square&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/SHAP-30304B?style=flat-square&logoColor=FFFFFF"/>
 
-### 03 — Cloud-Native Development
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🔵 03 / Cloud-Native Development</h3>
 
 Designing cloud-powered applications, serverless workflows and containerized services with an emphasis on scalability and reliability.
 
-`AWS` · `Docker` · `Lambda` · `S3` · `DynamoDB`
+<img src="https://img.shields.io/badge/AWS-382B16?style=flat-square&logo=amazonwebservices&logoColor=FF9900"/>
+<img src="https://img.shields.io/badge/Docker-123D59?style=flat-square&logo=docker&logoColor=2496ED"/>
+<img src="https://img.shields.io/badge/Lambda-382B16?style=flat-square&logo=awslambda&logoColor=FF9900"/>
+<img src="https://img.shields.io/badge/Amazon_S3-173B2A?style=flat-square&logo=amazons3&logoColor=569A31"/>
+<img src="https://img.shields.io/badge/DynamoDB-17354C?style=flat-square&logo=amazondynamodb&logoColor=4053D6"/>
 
-### 04 — DevOps & System Design
+</td>
+<td width="50%" valign="top">
+
+<h3>🟠 04 / DevOps & System Design</h3>
 
 Exploring automation, CI/CD pipelines, infrastructure orchestration and system architecture for dependable software delivery.
 
-`Git` · `GitHub` · `Jenkins` · `Kubernetes` · `CI/CD`
+<img src="https://img.shields.io/badge/Git-38221B?style=flat-square&logo=git&logoColor=F05032"/>
+<img src="https://img.shields.io/badge/GitHub-24292E?style=flat-square&logo=github&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Jenkins-3B2929?style=flat-square&logo=jenkins&logoColor=D24939"/>
+<img src="https://img.shields.io/badge/Kubernetes-172E50?style=flat-square&logo=kubernetes&logoColor=326CE5"/>
+<img src="https://img.shields.io/badge/CI%2FCD-303030?style=flat-square&logo=githubactions&logoColor=2088FF"/>
+
+</td>
+</tr>
+</table>
 
 <p align="center">
   <b>THINK · BUILD · AUTOMATE · IMPROVE</b>
