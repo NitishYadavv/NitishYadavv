@@ -347,13 +347,13 @@ Exploring automation, CI/CD pipelines, infrastructure orchestration and system a
   <a href="https://github.com/NitishYadavv">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/nitish-yadavvv/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://nitish-portfolio-xi-nine.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-14532D?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
-  <a href="mailto:YOUR_EMAIL_ADDRESS">
+  <a href="mailto:mrnitishyadavv@gmail.com">
     <img src="https://img.shields.io/badge/Email-B45309?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
