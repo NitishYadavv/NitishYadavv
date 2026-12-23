@@ -331,31 +331,45 @@ Exploring automation, CI/CD pipelines, infrastructure orchestration and system a
 </p>
 
 
-## `07 / LET'S CONNECT`
 
-I'm interested in collaborating on meaningful software projects, exploring engineering challenges and connecting with people who love building technology.
+<h2 align="center">07 / LET'S CONNECT</h2>
 
-<div align="center">
+<h3 align="center">
+  Let's build something meaningful.
+</h3>
 
-<a href="https://github.com/NitishYadavv">
-  <img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/nitish-yadavvv/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://nitish-portfolio-xi-nine.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-176B43?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="mailto:mrnitishyadavv@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<p align="center">
+  I'm always open to meaningful conversations, engineering
+  opportunities, collaborative projects and ideas that create impact.
+</p>
 
-<br/><br/>
+<p align="center">
+  <a href="https://github.com/NitishYadavv">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://nitish-portfolio-xi-nine.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-14532D?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL_ADDRESS">
+    <img src="https://img.shields.io/badge/Email-B45309?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
-**"Code with purpose, automate with precision, and never stop learning."**
+<br>
 
-<br/>
+<p align="center">
+  <i>Open to internships, collaborations and opportunities to build impactful products.</i>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1C6B43,50:123D28,100:07130D&height=110&section=footer" />
+<hr>
 
-</div>
+<h3 align="center">
+  THINK DEEPLY. BUILD INTELLIGENTLY. ENGINEER WHAT MATTERS.
+</h3>
+
+<p align="center">
+  <sub>Designed with curiosity. Driven by engineering. Focused on impact.</sub>
+</p>
