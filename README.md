@@ -177,8 +177,8 @@ Building end-to-end digital products, combining intuitive interfaces, robust bac
 
 <h3>🟣 02 / AI/ML & Explainable AI</h3>
 
-Exploring predictive modelling, intelligent systems, machine learning workflows and interpretable AI through applied research.
-
+Exploring predictive modelling, intelligent systems, machine learning workflows and interpretable AI through applied <br>research.
+<br><br>
 <img src="https://img.shields.io/badge/Python-193B59?style=flat-square&logo=python&logoColor=FFD43B"/>
 <img src="https://img.shields.io/badge/PyTorch-49251D?style=flat-square&logo=pytorch&logoColor=EE4C2C"/>
 <img src="https://img.shields.io/badge/Scikit--learn-49351C?style=flat-square&logo=scikitlearn&logoColor=F7931E"/>
@@ -222,14 +222,114 @@ Exploring automation, CI/CD pipelines, infrastructure orchestration and system a
 </p>
 
 
-## `06 / CURRENTLY EXPLORING`
 
-- Building more production-oriented full-stack applications.
-- Advancing machine learning and model explainability workflows.
-- Exploring Kubernetes and CI/CD automation.
-- Improving software architecture and deployment practices.
+<h2>06 / CURRENTLY EXPLORING</h2>
+
+<p align="center">
+  <i>
+    Turning curiosity into practical engineering skills through research,
+    experimentation and continuous building.
+  </i>
+</p>
 
 ---
+
+<h3>
+  <img src="https://img.shields.io/badge/01-RESEARCH-14532D?style=flat-square"/>
+  Early Sepsis Prediction & Explainable AI
+</h3>
+
+<p>
+  Developing an ongoing research project exploring early sepsis risk
+  prediction using MIMIC-IV clinical data.
+</p>
+
+- Exploring clinical time-series data and feature engineering.
+- Studying leakage-aware prediction and patient-level validation.
+- Investigating interpretable machine learning using SHAP.
+
+<p>
+  <img src="https://img.shields.io/badge/MIMIC--IV-Clinical_Data-164E63?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Machine_Learning-7C3AED?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Explainable_AI-6D28D9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Status-Ongoing-166534?style=flat-square"/>
+</p>
+
+---
+
+<h3>
+  <img src="https://img.shields.io/badge/02-BUILDING-1D4ED8?style=flat-square"/>
+  Production-Oriented Product Engineering
+</h3>
+
+<p>
+  Strengthening full-stack engineering through practical application
+  development, backend architecture and end-to-end product workflows.
+</p>
+
+- Improving API design, database integration and application architecture.
+- Exploring scalable backend patterns and maintainable codebases.
+- Refining user experience and production deployment workflows.
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js"/>
+  <img src="https://img.shields.io/badge/Node.js-234B32?style=flat-square&logo=node.js&logoColor=68A063"/>
+  <img src="https://img.shields.io/badge/MongoDB-123D2B?style=flat-square&logo=mongodb&logoColor=47A248"/>
+</p>
+
+---
+
+<h3>
+  <img src="https://img.shields.io/badge/03-LEARNING-6D28D9?style=flat-square"/>
+  Applied AI & Model Interpretability
+</h3>
+
+<p>
+  Deepening practical understanding of machine learning workflows,
+  predictive modelling and interpretable intelligent systems.
+</p>
+
+- Exploring model evaluation and feature importance.
+- Strengthening PyTorch and Scikit-learn workflows.
+- Understanding model behaviour through explainability techniques.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-193B59?style=flat-square&logo=python&logoColor=FFD43B"/>
+  <img src="https://img.shields.io/badge/PyTorch-49251D?style=flat-square&logo=pytorch&logoColor=EE4C2C"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SHAP-30304B?style=flat-square"/>
+</p>
+
+---
+
+<h3>
+  <img src="https://img.shields.io/badge/04-EXPLORING-B45309?style=flat-square"/>
+  Cloud Infrastructure & Automation
+</h3>
+
+<p>
+  Expanding knowledge of cloud-native systems, infrastructure automation
+  and reliable software delivery.
+</p>
+
+- Exploring container orchestration and deployment strategies.
+- Strengthening CI/CD pipeline concepts and automation.
+- Understanding scalable infrastructure and system design.
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-382B16?style=flat-square&logo=amazonwebservices&logoColor=FF9900"/>
+  <img src="https://img.shields.io/badge/Docker-123D59?style=flat-square&logo=docker"/>
+  <img src="https://img.shields.io/badge/Kubernetes-172E50?style=flat-square&logo=kubernetes"/>
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white"/>
+</p>
+
+---
+
+<p align="center">
+  <b>LEARN WITH PURPOSE · BUILD WITH INTENT · ENGINEER FOR IMPACT</b>
+</p>
+
 
 ## `07 / LET'S CONNECT`
 
