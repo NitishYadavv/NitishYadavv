@@ -139,10 +139,14 @@ A personal engineering portfolio showcasing projects, technical capabilities, pr
   <img width="49%" src="https://streak-stats.demolab.com?user=NitishYadavv&hide_border=true&background=0D1117&ring=70D9A0&fire=70D9A0&currStreakLabel=70D9A0&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 </p>
 
-### Most Used Languages
+
 
 <p align="center">
-  <img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitishYadavv&layout=compact&hide_border=true&bg_color=0D1117&title_color=70D9A0&text_color=C9D1D9&langs_count=8" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=NitishYadavv&layout=compact&hide_border=true&bg_color=0D1117&title_color=70D9A0&text_color=C9D1D9&langs_count=8"
+    width="420"
+    alt="Most Used Languages"
+  />
 </p>
 
 
